@@ -1,6 +1,6 @@
 cask "cleven" do
-  version "1.0.22"
-  sha256 arm:          "ffed96a4bc10a04434eef9c472c45b300d4e44e9ffada5a30a726a231896bb97"
+  version "1.0.23"
+  sha256 arm:          "3d3dfc60adcfe6e5ef301a67afbda143580c6bd72853b95eee0fb73cd0ed9900"
   url "https://github.com/ardvis/homebrew-tap/releases/download/cleven-v#{version}/cleven-macos-arm64.tar.gz"
 
   depends_on macos: :golden_gate
